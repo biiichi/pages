@@ -1,6 +1,6 @@
 ---
 title: Paper Planet
-date: 2026-XX-XX
+date: 2026-12-04
 header-includes: <link rel="icon" href="../favicon.svg" sizes="any" type="image/svg+xml">
 ---
 
@@ -13,7 +13,7 @@ header-includes: <link rel="icon" href="../favicon.svg" sizes="any" type="image/
 - [げむすきゲーム紹介【２】 Advent Calendar 2026](https://adventar.org/calendars/12732)
 
 2024 年以来2回目の参加です。
-前回[^fo]が長すぎたので今回は手短に『**Paper Planet**』というゲームを紹介します。
+前回の記事[^fo]が長かったので今回は手短に『**Paper Planet**』というゲームを紹介します。
 
 <iframe src="https://store.steampowered.com/widget/1504250/" frameborder="0" width="540" height="190"></iframe>
 
@@ -49,8 +49,7 @@ AキーとDキーでタレットを動かして左クリックで弾を発射し
 
 <br>
 
-ある程度敵を撃破するとウェーブクリアです。
-一定ウェーブでアイテムが手に入るので好きな物を選んでパワーアップしましょう。
+一定ウェーブ耐えきるとアイテムが手に入るので好きな物を選んでパワーアップしましょう。
 16ウェーブ毎にボス戦となり、計6体のボスを倒せればクリアです。
 
 ![アイテムは全部で約180種類](../../public/img/paper_planet/system5.png)
@@ -59,7 +58,7 @@ AキーとDキーでタレットを動かして左クリックで弾を発射し
 
 **以上！**
 とてもシンプル。
-一周20分ほどで終わりますし難易度を補正する機能[^difficulty]もあるので慣れていない人でもカジュアルに遊べます。
+一周20分ほどで終わりますし難易度を補正する機能[^difficulty]もあるので気軽に遊べます。
 
 ちなみにローカル co-op のマルチプレイ対応ですが私は~~遊ぶ人がいm~~遊んだことがありません。
 Steam のリモートプレイでいけそうな気はする。
