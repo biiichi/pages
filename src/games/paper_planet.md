@@ -25,34 +25,34 @@ header-includes: <link rel="icon" href="../favicon.svg" sizes="any" type="image/
 AキーとDキーでタレットを動かして左クリックで弾を発射します (自動連射モードもあり)。
 画面中央の惑星に向かって敵が次々とやって来るので、カーソルで狙って撃ちましょう。
 
-![界王星みたいなサイズ感](../../public/img/paper_planet/system1.gif)
+![界王星みたいなサイズ感](../img/paper_planet/system1.gif)
 
 <br>
 
 もちろん敵も攻撃してきます。黄色い弾が飛んで来たら避けましょう。
 <span style="color: #b0b0b0; font-size: 0.7em">思いっきり惑星に当たってますが無問題です。</span>
 
-![](../../public/img/paper_planet/system3.gif)
+![](../img/paper_planet/system3.gif)
 
 <br>
 
 赤い弾が惑星に当たるとダメージを受けてしまいます。右クリックでシールドを出して防ぎましょう。
 
-![](../../public/img/paper_planet/system4.gif)
+![](../img/paper_planet/system4.gif)
 
 <br>
 
 スペースキーを押すと180度反対側へ瞬時に移動できます。
 遠くの敵や赤弾に対応するのに便利です。
 
-![](../../public/img/paper_planet/system2.gif)
+![](../img/paper_planet/system2.gif)
 
 <br>
 
 一定ウェーブ耐えきるとアイテムが手に入るので好きな物を選んでパワーアップしましょう。
 16ウェーブ毎にボス戦となり、計6体のボスを倒せればクリアです。
 
-![アイテムは全部で約180種類](../../public/img/paper_planet/system5.png)
+![アイテムは全部で約180種類](../img/paper_planet/system5.png)
 
 <br>
 
@@ -73,19 +73,19 @@ Steam のリモートプレイでいけそうな気はする。
 
 例えばこんな感じとか
 
-![](../../public/img/paper_planet/wachawacha1.gif)
+![](../img/paper_planet/wachawacha1.gif)
 
 <br>
 
 こんな感じとか
 
-![](../../public/img/paper_planet/wachawacha2.gif)
+![](../img/paper_planet/wachawacha2.gif)
 
 <br>
 
 こんな感じになります。敵の弾は強調して表示してくれるので安心()
 
-![オレンジの粒も全て弾です](../../public/img/paper_planet/wachawacha3.gif)
+![オレンジの粒も全て弾です](../img/paper_planet/wachawacha3.gif)
 
 <br>
 
@@ -96,7 +96,7 @@ Steam のリモートプレイでいけそうな気はする。
 ゲーム内ではおそらく説明されませんが、攻撃力が上がるにつれて弾のサイズも大きくなる仕様があるため、**惑星よりデカい弾**を撃てたりしてウケます。
 それぞれの強みも考えながら色々試してみましょう。
 
-![好きな実績](../../public/img/paper_planet/achievement.png)
+![好きな実績](../img/paper_planet/achievement.png)
 
 <br>
 
@@ -104,7 +104,7 @@ Steam のリモートプレイでいけそうな気はする。
 手書き調のデザインはフラッシュゲーム[^design]に影響を受けたとのことで、「EYEZMAZE」や「0銭ゲーム喫茶」といったサイトから PC ゲームをするようになった私にかなり刺さりました。
 UI が常にうごうごしてる辺りにどこか懐かしさを感じます。
 
-![かわい<br>いね](../../public/img/paper_planet/yuru.gif)
+![かわい<br>いね](../img/paper_planet/yuru.gif)
 
 
 # おわりに
