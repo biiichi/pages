@@ -17,7 +17,7 @@ header-includes: <link rel="icon" href="../favicon.svg" sizes="any" type="image/
 
 <iframe src="https://store.steampowered.com/widget/1504250/" frameborder="0" width="540" height="190"></iframe>
 
-**※ゲームの性質上、目に優しくない gif を含みます。**
+**※ゲームの性質上、目に優しくないアニメーションを含みます。**
 
 # システム
 
