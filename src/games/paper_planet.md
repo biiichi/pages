@@ -25,27 +25,27 @@ header-includes: <link rel="icon" href="../favicon.svg" sizes="any" type="image/
 AキーとDキーでタレットを動かして左クリックで弾を発射します (自動連射モードもあり)。
 画面中央の惑星に向かって敵が次々とやって来るので、カーソルで狙って撃ちましょう。
 
-![界王星みたいなサイズ感](../img/paper_planet/system1.gif)
+![界王星みたいなサイズ感](../img/paper_planet/system1.webp)
 
 <br>
 
 もちろん敵も攻撃してきます。黄色い弾が飛んで来たら避けましょう。
 <span style="color: #b0b0b0; font-size: 0.7em">思いっきり惑星に当たってますが無問題です。</span>
 
-![](../img/paper_planet/system3.gif)
+![](../img/paper_planet/system3.webp)
 
 <br>
 
 赤い弾が惑星に当たるとダメージを受けてしまいます。右クリックでシールドを出して防ぎましょう。
 
-![](../img/paper_planet/system4.gif)
+![](../img/paper_planet/system4.webp)
 
 <br>
 
 スペースキーを押すと180度反対側へ瞬時に移動できます。
 遠くの敵や赤弾に対応するのに便利です。
 
-![](../img/paper_planet/system2.gif)
+![](../img/paper_planet/system2.webp)
 
 <br>
 
@@ -73,19 +73,19 @@ Steam のリモートプレイでいけそうな気はする。
 
 例えばこんな感じとか
 
-![](../img/paper_planet/wachawacha1.gif)
+![](../img/paper_planet/wachawacha1.webp)
 
 <br>
 
 こんな感じとか
 
-![](../img/paper_planet/wachawacha2.gif)
+![](../img/paper_planet/wachawacha2.webp)
 
 <br>
 
 こんな感じになります。敵の弾は強調して表示してくれるので安心()
 
-![オレンジの粒も全て弾です](../img/paper_planet/wachawacha3.gif)
+![オレンジの粒も全て弾です](../img/paper_planet/wachawacha3.webp)
 
 <br>
 
@@ -104,7 +104,7 @@ Steam のリモートプレイでいけそうな気はする。
 手書き調のデザインはフラッシュゲーム[^design]に影響を受けたとのことで、「EYEZMAZE」や「0銭ゲーム喫茶」といったサイトから PC ゲームをするようになった私にかなり刺さりました。
 UI が常にうごうごしてる辺りにどこか懐かしさを感じます。
 
-![かわい<br>いね](../img/paper_planet/yuru.gif)
+![かわい<br>いね](../img/paper_planet/yuru.webp)
 
 
 # おわりに
