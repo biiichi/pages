@@ -19,7 +19,7 @@ header-includes: <link rel="icon" href="../favicon.svg" sizes="any" type="image/
 
 ## 注意
 
-成人向けのゲームについて扱うため、NSFW[^nsfw] なスクリーンショットを含みます。
+成人向けのゲームについて扱うため、記事内に NSFW[^nsfw] なスクリーンショットを含みます。
 R18 要素はありませんが苦手な方はご注意ください。
 また、メインストーリーや演出の重大なネタバレがあります。
 
